@@ -20,6 +20,6 @@ This project analyzes performance of Bitcoin and compared its performance with t
 - Evaluated Bitcoin's potential as a diversification tool.
 
 ## Tools Used
-- PYTHON (matplot, pandas)
+- PYTHON (matplot, pandas, seaborn, numpy)
 - R
 - POWER BI
